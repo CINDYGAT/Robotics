@@ -23,6 +23,10 @@ ANTES DE EJECUTAR
 COORDENADAS (en milímetros, vistas desde atrás del robot)
   X = adelante / atrás     Y = izquierda (+) / derecha (-)
   Z = arriba / abajo       R = giro de la ventosa, en grados
+  ROJO	25°
+  VERDE	55°
+  AZUL	85°
+  DESCONOCIDO	no se mueve
 """
 
 # =====================================================================
